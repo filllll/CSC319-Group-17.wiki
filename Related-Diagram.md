@@ -1,1 +1,1 @@
-Related Diagram
+### Class Diagrams
