@@ -1,4 +1,4 @@
-### Class Diagrams
+### Class Diagram
 ![Imgur](https://i.imgur.com/TDJW3rd.png)
 
 ### Use-case Diagram
