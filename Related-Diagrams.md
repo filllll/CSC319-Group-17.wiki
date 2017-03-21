@@ -14,4 +14,4 @@
 ![Imgur](http://i.imgur.com/SctO5LC.png)
 
 ### Activity Diagram
-![Imgur](http://i.imgur.com/dyS0s4p.png)
+![Imgur](https://i.imgur.com/Imuympg.png)
