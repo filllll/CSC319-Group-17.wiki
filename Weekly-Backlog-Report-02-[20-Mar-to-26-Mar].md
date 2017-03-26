@@ -1,6 +1,6 @@
 # Weekly Backlog Report
 ### Burndownchart
-รอเสร็จวีค
+[Imgur](http://i.imgur.com/YOEbOT5.gif)
 
 Day|Sprint|Date|Add|Done/Archived
 ---|---|---|---|---
