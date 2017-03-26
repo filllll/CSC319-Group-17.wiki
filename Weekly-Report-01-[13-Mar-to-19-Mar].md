@@ -4,6 +4,6 @@ We arranged a small discussion on Saturday to talk about the plan and the assign
 ***
 
 ### Chaiyapat Tantiworachot (58130500208)
-- Create the activity diagram
+- Create the use-case diagram
 ### Naravit Sudthawornkul (58130500223)
 - Create the class diagram
