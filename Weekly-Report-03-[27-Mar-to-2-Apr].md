@@ -1,2 +1,2 @@
-### Consultation
-Have a consultation about how the project should be done
+### Discussion
+Have a discussion about how the project should be done
