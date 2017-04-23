@@ -1,2 +1,2 @@
-### Consultation
-Have a consultation about how Driver class works
+### Discussion
+Have a discussion about how Driver class works
