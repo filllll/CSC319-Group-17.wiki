@@ -1,6 +1,6 @@
 # Weekly Backlog Report
 ### Burndownchart
-![Imgur](http://i.imgur.com/RTzoOgF.png)
+![Imgur](https://i.imgur.com/G0kVDkH.png)
 
 Day|Sprint|Date|Add|Done/Archived
 ---|---|---|---|---
@@ -18,7 +18,3 @@ Day|Sprint|Date|Add|Done/Archived
 
 Backlog Card|Date|Action|By
 ---|---|---|---
-Activity Diagram|20 Mar|Move to Done|Chaiyapat
-Sequence Diagram|20 Mar|Move to Done|Chaiyapat
-API Docs|22 Mar|Add|Naravit
-API Docs|26 Mar|Move to Done|Naravit
