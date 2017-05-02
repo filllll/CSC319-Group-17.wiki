@@ -18,6 +18,6 @@ Day|Sprint|Date|Add|Done/Archived
 
 Backlog Card|Date|Action|By
 ---|---|---|---
-Role Assignment|29 Mar|Move to Done|Chaiyapat
-Write Java|30 Mar|Move to Done|Chaiyapat
-Wrote Java|1 Apr|Add|Naravit
+Role Assignment|29 Mar|Done|1st year
+Write Java|30 Mar|Add|1st year
+Wrote Java|1 Apr|Add|1st year
